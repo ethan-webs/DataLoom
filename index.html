@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataLoom - Turn Spreadsheets into Stories</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2300BCD4'%3E%3Cpath d='M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z'/%3E%3C/svg%3E">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <p class="mb-0">
+                        <i class="fas fa-plug me-2"></i>
+                        Integrates with Salesforce, Google Analytics, and more.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="logo">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>DataLoom</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#product">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#solutions">Solutions</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#templates">Templates</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#pricing">Pricing</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Turn Spreadsheets into Stories.<br><span class="highlight">No Code Required.</span></h1>
+                    <p class="hero-subtitle">Create stunning data visualizations and interactive dashboards in minutes. Connect your data sources, drag and drop components, and share insights that drive decisions.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary btn-lg me-3">Start Free Trial</button>
+                        <button class="btn btn-outline-secondary btn-lg">Watch Demo</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">10K+</span>
+                            <span class="stat-label">Active Users</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Integrations</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">99.9%</span>
+                            <span class="stat-label">Uptime</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="dashboard-preview">
+                        <div class="dashboard-container">
+                            <div class="dashboard-header">
+                                <div class="dashboard-title">Sales Analytics Dashboard</div>
+                                <div class="dashboard-controls">
+                                    <div class="control-dot"></div>
+                                    <div class="control-dot"></div>
+                                    <div class="control-dot"></div>
+                                </div>
+                            </div>
+                            <div class="dashboard-content">
+                                <div class="chart-container">
+                                    <div class="chart chart-1" data-tooltip="Revenue Growth: +23% this quarter">
+                                        <div class="chart-bar" style="height: 60%"></div>
+                                        <div class="chart-bar" style="height: 80%"></div>
+                                        <div class="chart-bar" style="height: 45%"></div>
+                                        <div class="chart-bar" style="height: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="chart-container">
+                                    <div class="chart chart-2" data-tooltip="Customer Acquisition: 1,247 new customers">
+                                        <div class="chart-line"></div>
+                                    </div>
+                                </div>
+                                <div class="chart-container">
+                                    <div class="chart chart-3" data-tooltip="Conversion Rate: 3.2% average">
+                                        <div class="chart-pie"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connections Section -->
+    <section class="connections">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Connect Your Data Sources</h2>
+                    <div class="connections-grid">
+                        <div class="connection-item">
+                            <i class="fab fa-salesforce"></i>
+                            <span>Salesforce</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fab fa-google"></i>
+                            <span>Google Analytics</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fab fa-microsoft"></i>
+                            <span>Excel</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fab fa-stripe"></i>
+                            <span>Stripe</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fab fa-hubspot"></i>
+                            <span>HubSpot</span>
+                        </div>
+                        <div class="connection-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Template Gallery -->
+    <section class="templates" id="templates">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Dashboard Templates</h2>
+                    <p class="section-subtitle text-center">Choose from professionally designed templates for every use case</p>
+                    <div class="template-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="marketing">Marketing</button>
+                        <button class="filter-btn" data-filter="sales">Sales</button>
+                        <button class="filter-btn" data-filter="operations">Operations</button>
+                    </div>
+                    <div class="template-grid">
+                        <div class="template-card" data-category="marketing">
+                            <div class="template-preview">
+                                <div class="template-chart marketing-chart"></div>
+                            </div>
+                            <div class="template-info">
+                                <h3>Marketing Analytics</h3>
+                                <p>Track campaigns, leads, and ROI</p>
+                            </div>
+                        </div>
+                        <div class="template-card" data-category="sales">
+                            <div class="template-preview">
+                                <div class="template-chart sales-chart"></div>
+                            </div>
+                            <div class="template-info">
+                                <h3>Sales Performance</h3>
+                                <p>Monitor pipeline and revenue</p>
+                            </div>
+                        </div>
+                        <div class="template-card" data-category="operations">
+                            <div class="template-preview">
+                                <div class="template-chart operations-chart"></div>
+                            </div>
+                            <div class="template-info">
+                                <h3>Operations Dashboard</h3>
+                                <p>Track efficiency and KPIs</p>
+                            </div>
+                        </div>
+                        <div class="template-card" data-category="marketing">
+                            <div class="template-preview">
+                                <div class="template-chart marketing-chart-2"></div>
+                            </div>
+                            <div class="template-info">
+                                <h3>Social Media Analytics</h3>
+                                <p>Engagement and reach metrics</p>
+                            </div>
+                        </div>
+                        <div class="template-card" data-category="sales">
+                            <div class="template-preview">
+                                <div class="template-chart sales-chart-2"></div>
+                            </div>
+                            <div class="template-info">
+                                <h3>Customer Insights</h3>
+                                <p>Behavior and satisfaction data</p>
+                            </div>
+                        </div>
+                        <div class="template-card" data-category="operations">
+                            <div class="template-preview">
+                                <div class="template-chart operations-chart-2"></div>
+                            </div>
+                            <div class="template-info">
+                                <h3>Financial Overview</h3>
+                                <p>Revenue and expense tracking</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">How It Works</h2>
+                    <div class="steps-container">
+                        <div class="step">
+                            <div class="step-icon">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <h3>1. Connect</h3>
+                            <p>Link your data sources with one-click integrations. No technical setup required.</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-icon">
+                                <i class="fas fa-mouse-pointer"></i>
+                            </div>
+                            <h3>2. Drag & Drop</h3>
+                            <p>Build your dashboard using our intuitive drag-and-drop interface. Customize charts and layouts instantly.</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-icon">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <h3>3. Share & Embed</h3>
+                            <p>Share insights with your team or embed dashboards directly into your applications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="use-cases">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">Built for Every Role</h2>
+                    <div class="use-case-tabs">
+                        <button class="tab-btn active" data-tab="marketers">Marketers</button>
+                        <button class="tab-btn" data-tab="ceos">CEOs</button>
+                        <button class="tab-btn" data-tab="analysts">Analysts</button>
+                    </div>
+                    <div class="tab-content">
+                        <div class="tab-pane active" id="marketers">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h3>Marketing Teams</h3>
+                                    <p>Track campaign performance, lead generation, and ROI across all channels. Create beautiful reports that stakeholders actually want to read.</p>
+                                    <ul class="feature-list">
+                                        <li><i class="fas fa-check"></i> Campaign performance tracking</li>
+                                        <li><i class="fas fa-check"></i> Lead attribution analysis</li>
+                                        <li><i class="fas fa-check"></i> Social media insights</li>
+                                        <li><i class="fas fa-check"></i> Automated reporting</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="use-case-visual marketing-visual"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="ceos">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h3>Executive Leadership</h3>
+                                    <p>Get high-level insights and KPIs at a glance. Make data-driven decisions with executive dashboards that focus on what matters most.</p>
+                                    <ul class="feature-list">
+                                        <li><i class="fas fa-check"></i> Executive KPI dashboards</li>
+                                        <li><i class="fas fa-check"></i> Real-time business metrics</li>
+                                        <li><i class="fas fa-check"></i> Trend analysis</li>
+                                        <li><i class="fas fa-check"></i> Mobile-optimized views</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="use-case-visual ceo-visual"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane" id="analysts">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6">
+                                    <h3>Data Analysts</h3>
+                                    <p>Dive deep into your data with advanced visualization tools. Create interactive dashboards that tell compelling data stories.</p>
+                                    <ul class="feature-list">
+                                        <li><i class="fas fa-check"></i> Advanced chart types</li>
+                                        <li><i class="fas fa-check"></i> Custom calculations</li>
+                                        <li><i class="fas fa-check"></i> Data drill-down capabilities</li>
+                                        <li><i class="fas fa-check"></i> Export to multiple formats</li>
+                                    </ul>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="use-case-visual analyst-visual"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="section-title text-center">What Our Users Say</h2>
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"DataLoom transformed how we present data to our clients. What used to take hours now takes minutes, and the results are stunning."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <h4>Sarah Chen</h4>
+                                    <span>Data Analyst, TechCorp</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"As a non-technical manager, I love how intuitive DataLoom is. I can create professional dashboards without any coding knowledge."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <h4>Michael Rodriguez</h4>
+                                    <span>Marketing Manager, GrowthCo</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"The integrations are seamless and the visualizations are beautiful. Our team productivity has increased significantly."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <h4>Emily Johnson</h4>
+                                    <span>CEO, StartupXYZ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>DataLoom</span>
+                        </div>
+                        <p>Turn your data into compelling stories with our no-code visualization platform.</p>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Product</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">Templates</a></li>
+                        <li><a href="#">API</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Resources</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5>Connect</h5>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-12">
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 DataLoom. Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
